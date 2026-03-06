@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "skills": {
+    "xclaw02": {
+      "source": "openclaw/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/openclaw/skills.git",
+      "skillFolderHash": "",
+      "installedAt": "2026-03-01T07:50:07.730Z",
+      "updatedAt": "2026-03-01T07:50:07.730Z"
+    }
+  },
+  "dismissed": {}
+}

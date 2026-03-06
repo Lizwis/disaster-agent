@@ -1,0 +1,59 @@
+{
+  "disasters": [
+    {
+      "id": 1740821001,
+      "title": "Flash Flood - Kaalfontein",
+      "description": "Rapid rising water levels in informal settlements. 40+ structures damaged. Immediate need for blankets and clean water.",
+      "lat": -25.9912,
+      "lng": 28.1845,
+      "severity": "Critical",
+      "wallet": "0x742d35Cc6634C0532925a3b844Bc454e4438f44e",
+      "status": "Active",
+      "timestamp": "2026-03-01T07:15:00Z"
+    },
+    {
+      "id": 1740821002,
+      "title": "Structural Collapse - Rabie Ridge",
+      "description": "Heavy storm caused a warehouse roof collapse. Emergency services on site. Search and rescue in progress.",
+      "lat": -26.005,
+      "lng": 28.175,
+      "severity": "High",
+      "wallet": "0x123f681646d4a755814fAFB934e81084d78fe022",
+      "status": "Active",
+      "timestamp": "2026-03-01T08:30:00Z"
+    },
+    {
+      "id": 1740821003,
+      "title": "Veld Fire - Blue Hills",
+      "description": "Strong winds spreading fire toward residential outskirts. Residents advised to evacuate. Air support requested.",
+      "lat": -25.9654,
+      "lng": 28.1023,
+      "severity": "High",
+      "wallet": "0x987b35Cc6634C0532925a3b844Bc454e4438f999",
+      "status": "Monitoring",
+      "timestamp": "2026-03-01T09:00:00Z"
+    },
+    {
+      "id": 1740821004,
+      "title": "Power Grid Failure - Kyalami",
+      "description": "Substation explosion resulting in total blackout for Sector 4. Estimated repair time: 48 hours. Medical centers on backup power.",
+      "lat": -25.998,
+      "lng": 28.067,
+      "severity": "Medium",
+      "wallet": "0x456d35Cc6634C0532925a3b844Bc454e4438f222",
+      "status": "Active",
+      "timestamp": "2026-03-01T09:10:00Z"
+    },
+    {
+      "id": 1740821005,
+      "title": "Chemical Spill - Clayville Industrial",
+      "description": "Leaking tanker at a processing plant. 500m exclusion zone established. Hazmat teams neutralizing the area.",
+      "lat": -25.961,
+      "lng": 28.221,
+      "severity": "Critical",
+      "wallet": "0x321d35Cc6634C0532925a3b844Bc454e4438f111",
+      "status": "Active",
+      "timestamp": "2026-03-01T09:20:00Z"
+    }
+  ]
+}
